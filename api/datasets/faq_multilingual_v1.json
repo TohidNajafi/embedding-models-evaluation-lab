@@ -1,0 +1,121 @@
+{
+    "id": "faq_multilingual_v1",
+    "name": "FAQ Multilingual v1",
+    "description": "Sample multilingual support FAQ dataset in EN/DE for testing embedding retrieval.",
+    "languages": ["en", "de"],
+    "documents": [
+      {
+        "id": "d_refund_policy",
+        "text": "You can request a refund within 30 days of your purchase. To start a refund, go to your account, open the Orders page, select the order, and click on Request refund.",
+        "metadata": { "topic": "billing", "language": "en" }
+      },
+      {
+        "id": "d_refund_conditions",
+        "text": "Refunds are only available for unused digital products and unopened physical items. Shipping costs are non-refundable unless the product arrived damaged or defective.",
+        "metadata": { "topic": "billing", "language": "en" }
+      },
+      {
+        "id": "d_password_reset",
+        "text": "To reset your password, click on 'Forgot password' on the login page, enter your email address, and follow the instructions in the email we send you.",
+        "metadata": { "topic": "account", "language": "en" }
+      },
+      {
+        "id": "d_change_email",
+        "text": "You can change your email address from your profile settings. Go to Profile, open Account details, update your email, and confirm it through the verification link.",
+        "metadata": { "topic": "account", "language": "en" }
+      },
+      {
+        "id": "d_subscription_cancel",
+        "text": "You can cancel your subscription at any time from the Subscription page. Your access will remain active until the end of the current billing period.",
+        "metadata": { "topic": "subscription", "language": "en" }
+      },
+      {
+        "id": "d_subscription_renewal",
+        "text": "Subscriptions renew automatically at the end of each billing period. You will be charged using your default payment method unless you cancel beforehand.",
+        "metadata": { "topic": "subscription", "language": "en" }
+      },
+      {
+        "id": "d_shipping_time",
+        "text": "Standard shipping usually takes 3 to 5 business days. Express shipping is typically delivered within 1 to 2 business days.",
+        "metadata": { "topic": "shipping", "language": "en" }
+      },
+      {
+        "id": "d_shipping_countries",
+        "text": "We currently ship to all countries in the European Union, plus Switzerland, the United Kingdom, and Norway.",
+        "metadata": { "topic": "shipping", "language": "en" }
+      },
+      {
+        "id": "d_de_refund",
+        "text": "Sie können eine Rückerstattung innerhalb von 30 Tagen nach dem Kauf beantragen. Öffnen Sie dazu Ihre Bestellungen und klicken Sie auf 'Rückerstattung anfordern'.",
+        "metadata": { "topic": "billing", "language": "de" }
+      },
+      {
+        "id": "d_de_password_reset",
+        "text": "Um Ihr Passwort zurückzusetzen, klicken Sie auf der Anmeldeseite auf 'Passwort vergessen' und folgen Sie den Anweisungen in der E-Mail.",
+        "metadata": { "topic": "account", "language": "de" }
+      }
+    ],
+    "queries": [
+      {
+        "id": "q_001",
+        "text": "How can I get a refund for my order?",
+        "goldDocumentIds": ["d_refund_policy"],
+        "sliceInfo": { "language": "en", "topic": "billing", "difficulty": "easy" }
+      },
+      {
+        "id": "q_002",
+        "text": "What are the conditions for getting my money back?",
+        "goldDocumentIds": ["d_refund_conditions"],
+        "sliceInfo": { "language": "en", "topic": "billing", "difficulty": "medium" }
+      },
+      {
+        "id": "q_003",
+        "text": "I forgot my password, how do I log in again?",
+        "goldDocumentIds": ["d_password_reset"],
+        "sliceInfo": { "language": "en", "topic": "account", "difficulty": "easy" }
+      },
+      {
+        "id": "q_004",
+        "text": "Where can I change the email address of my account?",
+        "goldDocumentIds": ["d_change_email"],
+        "sliceInfo": { "language": "en", "topic": "account", "difficulty": "medium" }
+      },
+      {
+        "id": "q_005",
+        "text": "How do I cancel my subscription so it doesn't renew?",
+        "goldDocumentIds": ["d_subscription_cancel"],
+        "sliceInfo": { "language": "en", "topic": "subscription", "difficulty": "easy" }
+      },
+      {
+        "id": "q_006",
+        "text": "Will my subscription automatically renew every month?",
+        "goldDocumentIds": ["d_subscription_renewal"],
+        "sliceInfo": { "language": "en", "topic": "subscription", "difficulty": "easy" }
+      },
+      {
+        "id": "q_007",
+        "text": "How long does shipping take with standard delivery?",
+        "goldDocumentIds": ["d_shipping_time"],
+        "sliceInfo": { "language": "en", "topic": "shipping", "difficulty": "easy" }
+      },
+      {
+        "id": "q_008",
+        "text": "Do you ship to other European countries?",
+        "goldDocumentIds": ["d_shipping_countries"],
+        "sliceInfo": { "language": "en", "topic": "shipping", "difficulty": "medium" }
+      },
+      {
+        "id": "q_009",
+        "text": "Wie kann ich eine Rückerstattung beantragen?",
+        "goldDocumentIds": ["d_de_refund"],
+        "sliceInfo": { "language": "de", "topic": "billing", "difficulty": "easy" }
+      },
+      {
+        "id": "q_010",
+        "text": "Ich habe mein Passwort vergessen, was soll ich tun?",
+        "goldDocumentIds": ["d_de_password_reset"],
+        "sliceInfo": { "language": "de", "topic": "account", "difficulty": "easy" }
+      }
+    ]
+  }
+  

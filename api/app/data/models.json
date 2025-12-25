@@ -1,0 +1,12 @@
+[
+  {
+    "name": "bge-m3",
+    "dimension": 1024,
+    "description": "BGE M3 - multilingual embedding model via Ollama"
+  },
+  {
+    "name": "mxbai-embed-large",
+    "dimension": 1024,
+    "description": "MXBAI large embedding model for high-quality retrieval"
+  }
+]
